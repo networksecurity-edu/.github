@@ -16,4 +16,3 @@ A free, gamified course in computer and network security, open source and self-p
 ## Repositories
 
 - [`networksecurity-edu.github.io`](https://github.com/networksecurity-edu/networksecurity-edu.github.io) - the site itself, served directly from `main` by GitHub Pages
-- 
